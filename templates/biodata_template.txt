@@ -1,0 +1,21 @@
+BIODATA DIRI
+
+A. Data Pribadi
+• Nama Lengkap: {name}
+• Tempat, Tanggal Lahir: {pob}, {dob}
+• Alamat: {address}
+• Nomor HP / WhatsApp: {phone}
+• Email: {email}
+
+B. Jejak Digital
+{platforms_table}
+{instagram}
+{facebook}
+
+
+C. Sumber
+{sources}
+
+D. Verifikasi & Confidence
+{confidence_table}
+
