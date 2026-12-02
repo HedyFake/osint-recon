@@ -12,6 +12,23 @@
 
 **Cara memakai README ini:**
 1. Baca dulu **[Jalur Investigasi OSINT](#jalur-investigasi-osint)** untuk memahami urutan kerjanya.
+2. baca dulu semua #1. Struktur Repo
+osint-recon/
+├── README.md ← file ini
+├── SKILL.md ← manifest skill (untuk Claude Code / Hermes)
+├── scripts/
+│ ├── google_dork.py ← Google CSE (resmi) wrapper
+│ ├── profile_scraper.py ← scraper bio publik (BS4)
+│ ├── contact_harvester.py ← wrapper holehe + theHarvester
+│ ├── image_fetch.sh ← download + kitty icat
+│ └── merge_report.py ← gabung JSON → REPORT.md
+├── references/
+│ ├── TOOLS.md ← instalasi lengkap
+│ ├── PLATFORMS.md ← template URL platform
+│ ├── LEGAL_NOTES.md ← checklist legal
+│ └── TOOLS_CATALOG.md ← katalog tools (lihat §5)
+└── templates/
+└── biodata_template.txt
 3. Pakai **Daftar Isi** untuk langsung menuju kategori tool yang sesuai dengan data awal yang kamu punya.
 
 ---
